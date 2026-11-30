@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import clsx from 'clsx';
 import { useReveal } from '../hooks/useReveal';
 import SectionHeader from '../components/SectionHeader';
@@ -30,6 +30,14 @@ export default function Inventory({ inv, filters, setFilters, onOpen }) {
   const { vehicles, loading, error, updatedAt } = inv;
   const { cat, q, onlySale, sort, band } = filters;
   const set = patch => { setFilters(f => ({ ...f, ...patch })); setLimit(12); };
+  const fimRef = useRef(null);
+  useEffect(() => {
+    const el = fimRef.current;
+    if (!el || !('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver(ents => { if (ents.some(e => e.isIntersecting)) setLimit(l => l + 12); }, { rootMargin: '0px 0px 600px 0px' });
+    io.observe(el);
+    return () => io.disconnect();
+  });
 
   const stats = useMemo(() => CATS.slice(1).map(c => {
     const list = vehicles.filter(v => category(v) === c);
@@ -165,13 +173,8 @@ export default function Inventory({ inv, filters, setFilters, onOpen }) {
         {list.slice(0, limit).map(car => <CarCard key={car.vin} car={car} onOpen={onOpen} />)}
       </div>
 
-      {list.length > limit && (
-        <div className="flex justify-center mt-12">
-          <button onClick={() => setLimit(l => l + 12)} className="px-8 py-3 border border-white/20 rounded-sm text-white text-[0.65rem] tracking-widest uppercase hover:bg-white hover:text-black transition-all">
-            + {Math.min(12, list.length - limit)} {t('inv.units')}
-          </button>
-        </div>
-      )}
+      {/* 30/11 (Eder): rolagem infinita, os carros aparecem sozinhos ao rolar, sem botão "ver mais" */}
+      {list.length > limit && <div ref={fimRef} aria-hidden="true" className="h-px" />}
 
       <p className="max-w-3xl mx-auto text-center text-[0.65rem] text-white/35 leading-relaxed mt-14">{t('inv.disclaimer')}</p>
     </section>
