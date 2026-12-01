@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T14:05:06.406Z",
+  "updatedAt": "2026-12-01T20:04:54.314Z",
   "source": "https://www.thesummitmotorsports.com/inventory/",
-  "count": 78,
+  "count": 79,
   "vehicles": [
     {
       "vin": "5UX23EM00S9W39693",
@@ -649,11 +649,11 @@
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-310dfaaf54294253a126ebeb494c5e72.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-dae0627aa61e46e6b41fefcda47fa479.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-9c3947c0e10d40f98a42cc30496ec281.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-aeb9d5524c594afcb6a2daeb146da302.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-c11a8dc4655b4ebda1d22c96a455010e.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg"
+        "https://imagescf.dealercenter.net/640/480/202610-9c3947c0e10d40f98a42cc30496ec281.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-dae0627aa61e46e6b41fefcda47fa479.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-aeb9d5524c594afcb6a2daeb146da302.jpg"
       ],
       "loja": "summit"
     },
@@ -1644,6 +1644,48 @@
       "loja": "velocce"
     },
     {
+      "vin": "3C6UR5JJ5JG180320",
+      "stock": "180320",
+      "url": "https://www.thesummitmotorsports.com/inventory/ram/2500-crew-cab/180320/",
+      "imageCount": 13,
+      "name": "2018 RAM 2500 CREW CAB",
+      "price": null,
+      "totalPrice": null,
+      "priceText": "$26,999",
+      "wasPrice": null,
+      "dealerFee": null,
+      "mileage": 116950,
+      "transmission": "AUTOMATIC",
+      "drivetrain": "4WD",
+      "year": 2018,
+      "make": "RAM",
+      "model": "2500 Crew Cab",
+      "title": "2018 RAM 2500 Crew Cab Big Horn Pickup 4D 8 ft",
+      "body": "PICKUP",
+      "fuel": "Gasoline",
+      "engine": "V8, HEMI, 6.4 LITER",
+      "color": "Gray",
+      "interior": "Black",
+      "mpg": "-/-",
+      "priceValue": 26999,
+      "photos": [
+        "https://imagescf.dealercenter.net/640/480/202607-936655768d504400bbeca94a1eccc712.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-20ee6daba7dc46e6a9b953e459413108.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-446fa18976c6430a9f8c11401f70d5fd.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-2434a815ca7e4481a615ef433aa7a4b8.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-3527beb25cbd4b8ba187648d0913ef03.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-64774c722f404614b0d006c2e137ec69.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-6d13dab8e5b24c419ed12d4ba53aa0fe.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-bd1b7bf38e9248338c8ee6b7e00c3e95.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-a7becaa638f042a58fbf2ee877298c9f.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-9f8392b69b8146769c6d4bd94b95b1cf.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-ad0d1bf7d7154a838d39feefeaa2eae9.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-46d8e4ee34734e3bb69e76b63903b947.jpg",
+        "https://imagescf.dealercenter.net/640/480/202607-a904673805ba4cdebd5ede15c14637bb.jpg"
+      ],
+      "loja": "summit"
+    },
+    {
       "vin": "1C6SRFHTXKN839697",
       "stock": "",
       "url": "https://www.thesummitmotorsports.com/inventory/ram/1500-crew-cab/tr839697/",
@@ -1670,16 +1712,16 @@
       "priceValue": 26999,
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-e507e72b424d4a90ab8d401f7db1631b.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-5dce8c50f615418eb5700db1d638d542.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-1032a3309b7148318cd156b397a1bc84.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-cf14a3c17e654d528ba6d99ab78d6ee8.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-3d60b1a11dc54ca785d05ebbcc976d90.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-3f8a57a63a6a4be3894073bf2c2ff106.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-3edb0dfada514ec2a51f2dd744f0d737.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-b02fff6a62534e21a1543b006c71bfea.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-d17986574fc14006b2011bbfee6e1606.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-1032a3309b7148318cd156b397a1bc84.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-e507e72b424d4a90ab8d401f7db1631b.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-3d60b1a11dc54ca785d05ebbcc976d90.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-d033faed86174ae5a99bb6788cf0211c.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-3edb0dfada514ec2a51f2dd744f0d737.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-4b0ae599430f480391664078f01a81c8.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-3f8a57a63a6a4be3894073bf2c2ff106.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-9a37e30f6a86403cb0f93b1ab2c76d87.jpg"
+        "https://imagescf.dealercenter.net/640/480/202611-4b0ae599430f480391664078f01a81c8.jpg"
       ],
       "loja": "summit"
     },
@@ -1897,16 +1939,16 @@
       "mpg": "16/22",
       "priceValue": 25999,
       "photos": [
-        "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-cf14a3c17e654d528ba6d99ab78d6ee8.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-3f8a57a63a6a4be3894073bf2c2ff106.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-dcae91445392410ba75f66d56f8a12fa.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-f7f999806e7a41848183fdfdd1272321.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-32c4bc3707794f038215aeb49c9b5546.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-fbf6f83d4fcf40e2b4c9f739a74508df.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-d78233dbbb2a465fb951d1fe22c75d19.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-3edb0dfada514ec2a51f2dd744f0d737.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-1032a3309b7148318cd156b397a1bc84.jpg"
+        "https://imagescf.dealercenter.net/640/480/202612-55008a71a0e94d4b83eac65929cd214f.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-fd7346156b9e44fa80de1f052ee9c0a6.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-99dc889d6deb4749afeb1903f94ac2c8.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-0859bd0aef4a4ec59a31df2a6cbe97bc.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-135d9f7e75fa4595b530e6c7ede83372.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-afa70b73f8c04e878933d69fca4accc5.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-9b47759e51ce41f685d2194ac63a44ef.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-32ad6e26a74b4cc3b0991b04779e490d.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-400b38f6a48641beaa1aeeb4256e0473.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-87fba027b8ae40e3a37ec2b773c47e30.jpg"
       ],
       "loja": "summit"
     },
@@ -2593,10 +2635,10 @@
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-c11a8dc4655b4ebda1d22c96a455010e.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-cf14a3c17e654d528ba6d99ab78d6ee8.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-dae0627aa61e46e6b41fefcda47fa479.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-aeb9d5524c594afcb6a2daeb146da302.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-9c3947c0e10d40f98a42cc30496ec281.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-dae0627aa61e46e6b41fefcda47fa479.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-aeb9d5524c594afcb6a2daeb146da302.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-310dfaaf54294253a126ebeb494c5e72.jpg"
       ],
       "loja": "summit"
@@ -3569,8 +3611,8 @@
         "https://imagescf.dealercenter.net/640/480/202611-c11a8dc4655b4ebda1d22c96a455010e.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-9c3947c0e10d40f98a42cc30496ec281.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-dae0627aa61e46e6b41fefcda47fa479.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-aeb9d5524c594afcb6a2daeb146da302.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg"
+        "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-aeb9d5524c594afcb6a2daeb146da302.jpg"
       ],
       "loja": "summit"
     }
