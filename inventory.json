@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:04:54.314Z",
+  "updatedAt": "2026-12-02T14:05:04.864Z",
   "source": "https://www.thesummitmotorsports.com/inventory/",
   "count": 79,
   "vehicles": [
@@ -648,12 +648,13 @@
       "priceValue": 38999,
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-310dfaaf54294253a126ebeb494c5e72.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-c11a8dc4655b4ebda1d22c96a455010e.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-aeb9d5524c594afcb6a2daeb146da302.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-0e5fcaa424eb43ecaf6d409bb8a64d5f.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-9c3947c0e10d40f98a42cc30496ec281.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-dae0627aa61e46e6b41fefcda47fa479.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-aeb9d5524c594afcb6a2daeb146da302.jpg"
+        "https://imagescf.dealercenter.net/640/480/202611-c11a8dc4655b4ebda1d22c96a455010e.jpg"
       ],
       "loja": "summit"
     },
@@ -2608,9 +2609,9 @@
     },
     {
       "vin": "1FMJU1HT3JEA63400",
-      "stock": "",
+      "stock": "A63400",
       "url": "https://www.thesummitmotorsports.com/inventory/ford/expedition/a63400/",
-      "imageCount": 0,
+      "imageCount": 9,
       "name": "2018 FORD EXPEDITION",
       "price": null,
       "totalPrice": null,
@@ -2632,14 +2633,15 @@
       "mpg": "17/24",
       "priceValue": 18999,
       "photos": [
-        "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-c11a8dc4655b4ebda1d22c96a455010e.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-cf14a3c17e654d528ba6d99ab78d6ee8.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-9c3947c0e10d40f98a42cc30496ec281.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-dae0627aa61e46e6b41fefcda47fa479.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-aeb9d5524c594afcb6a2daeb146da302.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-310dfaaf54294253a126ebeb494c5e72.jpg"
+        "https://imagescf.dealercenter.net/640/480/202612-0e5fcaa424eb43ecaf6d409bb8a64d5f.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-7a7f63da7ed44152a9d99493fa431e0e.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-9880bd969f554ababcfacb23ac2ae3a4.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-82f34b844f504651b37cb8eeceb6d1c4.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-23669e2902454e1aad4d7a9e840af859.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-76ec5c83c8c94bb28312faad9f977ac1.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-91dcf163ca50489686a43dcce38c9f4a.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-66fcb393825b4a5497b81c651e3b96e3.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-4febe1a191584dc9a9fde3bef9c063a6.jpg"
       ],
       "loja": "summit"
     },
@@ -3575,8 +3577,8 @@
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
         "https://imagescf.dealercenter.net/640/480/202608-fb3643abc8c04ce388c4e43bcfa7cea9.jpg",
-        "https://imagescf.dealercenter.net/640/480/202604-482185a7efa94132b0f46e64d8c7acec.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-b215e993200d4972bb8d119b4eb3b227.jpg"
+        "https://imagescf.dealercenter.net/640/480/202610-b215e993200d4972bb8d119b4eb3b227.jpg",
+        "https://imagescf.dealercenter.net/640/480/202604-482185a7efa94132b0f46e64d8c7acec.jpg"
       ],
       "loja": "summit"
     },
@@ -3607,12 +3609,13 @@
       "priceValue": null,
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-aeb9d5524c594afcb6a2daeb146da302.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-310dfaaf54294253a126ebeb494c5e72.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-c11a8dc4655b4ebda1d22c96a455010e.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-9c3947c0e10d40f98a42cc30496ec281.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-dae0627aa61e46e6b41fefcda47fa479.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-aeb9d5524c594afcb6a2daeb146da302.jpg"
+        "https://imagescf.dealercenter.net/640/480/202612-0e5fcaa424eb43ecaf6d409bb8a64d5f.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-c11a8dc4655b4ebda1d22c96a455010e.jpg"
       ],
       "loja": "summit"
     }
