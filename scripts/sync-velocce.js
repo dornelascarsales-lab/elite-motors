@@ -131,7 +131,12 @@ async function main() {
   if (foraDoSite.length) console.log(`  fora do site por enquanto (sem foto na Velocce): ${foraDoSite.map(v => v.name).join(', ')}`);
   // 16/11: a Velocce não manda o tipo de carroceria; sem isso as SUVs caíam em "Carros" no filtro
   velocce = velocce.map(v => ({ ...v, body: tipoDe(v) }));
-  const vehicles = [...summit, ...velocce].sort((a, b) => (b.priceValue || 0) - (a.priceValue || 0));
+  // 05/12 (pedido do Eder): carro sem preço ou com preço zerado na Summit/Velocce ("Call For Price") = VENDIDO.
+  // Sai do site; se a loja voltar a mostrar preço, ele volta sozinho na próxima rodada.
+  const todos = [...summit, ...velocce];
+  const vendidos = todos.filter(v => !(v.priceValue > 0));
+  if (vendidos.length) console.log(`  fora do site (sem preço = vendido): ${vendidos.map(v => `${v.name} (${v.loja} ${v.stock})`).join(', ')}`);
+  const vehicles = todos.filter(v => v.priceValue > 0).sort((a, b) => (b.priceValue || 0) - (a.priceValue || 0));
   fs.writeFileSync(OUT_PATH, JSON.stringify({ ...inv, updatedAt: new Date().toISOString(), count: vehicles.length, vehicles }, null, 2));
   console.log(`inventory.json: ${summit.length} da Summit + ${velocce.length} da Velocce = ${vehicles.length} carros`);
 }
