@@ -60,6 +60,11 @@ async function detalhe(page, v) {
   const antesSpec = txt.slice(0, Math.max(0, txt.indexOf('Vehicle Specifications')));
   const precoPag = (antesSpec.match(/\$\s?[\d,]{4,}/g) || []).pop();
   if (precoPag) v = { ...v, priceText: precoPag.replace(/\s/g, '') };
+  // 05/12: carro com "Price: Call For Price" na Velocce não tem preço no cartão, e o cartão pegava o preço do
+  // vizinho (RAM 2023 e 2019 saíram a $5,999). Agora fica sem preço e o site mostra "consulte".
+  const linhaPreco = (txt.match(/\nPrice:\s*([^\n]+)/i) || [])[1] || '';
+  if (/call/i.test(linhaPreco)) v = { ...v, priceText: '', callForPrice: true };
+  else if (/\$\s?[\d,]{4,}/.test(linhaPreco)) v = { ...v, priceText: linhaPreco.match(/\$\s?[\d,]{4,}/)[0].replace(/\s/g, '') };
   const [year, ...rest] = v.name.split(' ');
   const trim = campo('Trim');
   return {
@@ -112,7 +117,9 @@ async function main() {
   const porEstoque = Object.fromEntries(Object.values(cache).filter(c => c.loja === 'velocce').map(c => [c.stock, c]));
   velocce = velocce.map(v => {
     const antigo = (v.vin && cache[v.vin]) || porEstoque[v.stock];
-    if ((!v.photos || !v.photos.length) && antigo) return { ...antigo, priceText: v.priceText || antigo.priceText, priceValue: v.priceValue || antigo.priceValue, loja: 'velocce' };
+    if ((!v.photos || !v.photos.length) && antigo) return v.callForPrice
+      ? { ...antigo, priceText: '', priceValue: null, loja: 'velocce' }
+      : { ...antigo, priceText: v.priceText || antigo.priceText, priceValue: v.priceValue || antigo.priceValue, loja: 'velocce' };
     return v;
   });
   for (const v of velocce) if (v.vin && v.photos && v.photos.length) cache[v.vin] = v;
