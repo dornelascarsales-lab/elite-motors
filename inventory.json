@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:05:25.229Z",
+  "updatedAt": "2026-12-07T14:03:51.551Z",
   "source": "https://www.thesummitmotorsports.com/inventory/",
   "count": 71,
   "vehicles": [
@@ -1000,7 +1000,7 @@
       "vin": "1FTEW1EP0LFA85956",
       "stock": "A85956",
       "url": "https://www.velocceauto.com/inventory/ford/f150-supercrew-cab/a85956/",
-      "imageCount": 11,
+      "imageCount": 10,
       "name": "2020 FORD F150 SUPERCREW CAB",
       "price": null,
       "totalPrice": null,
@@ -1022,17 +1022,16 @@
       "mpg": "",
       "priceValue": 29999,
       "photos": [
-        "https://imagescf.dealercenter.net/640/480/202611-02c9cc5730c14e9aa66b5d5cb8f51067.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-98ef3d1f4fbd4025836edca75efab1ba.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-1d3650b3bbaf4601a41cc9ed9dd00435.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-554b356b4aa64159a9ff1fd33629a982.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-63d339371aa34d2ca18428c5505d6e02.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-676edce4e9ab464ba66f5a5f162da286.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-7b104ba78a494b9ab5ce5fac81dd3929.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-df947aef487b4852934d1d43317e3212.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-4666aed483f34b709d34cd360871338d.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-05101ed85be2461f86af0dd84cd04268.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-a617a86936594414bfc6298d2f7ee140.jpg"
+        "https://imagescf.dealercenter.net/640/480/202612-8eb7077d861740dab2746e848e99c4c3.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-890919dd97964c20b90f1ce8bd827591.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-636726dc4f3e47b2b4e85ee847cc546c.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-346ad2c19c664e68820978aa5538006d.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-e89c483f5e904936ba549655ecb7c116.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-74ad5cf81bef4828ba03882609e9244c.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-0025f87870a9437bb97fc6bce3a846b5.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-4e1e2053593249b3ba6f6dbaab7f1cab.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-90ec5b78c3a646b7bddc040aa0f041b3.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-55079ca0e6f146f0a88db875f1bc5481.jpg"
       ],
       "loja": "velocce"
     },
@@ -1567,15 +1566,15 @@
       "priceValue": 26999,
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-b02fff6a62534e21a1543b006c71bfea.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-9a37e30f6a86403cb0f93b1ab2c76d87.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-3d60b1a11dc54ca785d05ebbcc976d90.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-3f8a57a63a6a4be3894073bf2c2ff106.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-d17986574fc14006b2011bbfee6e1606.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-1032a3309b7148318cd156b397a1bc84.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-cf14a3c17e654d528ba6d99ab78d6ee8.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-3d60b1a11dc54ca785d05ebbcc976d90.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-4b0ae599430f480391664078f01a81c8.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-5dce8c50f615418eb5700db1d638d542.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-3f8a57a63a6a4be3894073bf2c2ff106.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-b02fff6a62534e21a1543b006c71bfea.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-d17986574fc14006b2011bbfee6e1606.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-e507e72b424d4a90ab8d401f7db1631b.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-5dce8c50f615418eb5700db1d638d542.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-3edb0dfada514ec2a51f2dd744f0d737.jpg"
       ],
       "loja": "summit"
@@ -3146,8 +3145,8 @@
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
         "https://imagescf.dealercenter.net/640/480/202608-fb3643abc8c04ce388c4e43bcfa7cea9.jpg",
         "https://imagescf.dealercenter.net/640/480/202603-0d57422c3f5449b9b1496b5f16b210e1.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-b215e993200d4972bb8d119b4eb3b227.jpg",
-        "https://imagescf.dealercenter.net/640/480/202604-482185a7efa94132b0f46e64d8c7acec.jpg"
+        "https://imagescf.dealercenter.net/640/480/202604-482185a7efa94132b0f46e64d8c7acec.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-b215e993200d4972bb8d119b4eb3b227.jpg"
       ],
       "loja": "summit"
     },
