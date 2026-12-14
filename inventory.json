@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T20:05:30.919Z",
+  "updatedAt": "2026-12-14T16:03:55.158Z",
   "source": "https://www.thesummitmotorsports.com/inventory/",
-  "count": 69,
+  "count": 70,
   "vehicles": [
     {
       "vin": "5UX23EM00S9W39693",
@@ -62,6 +62,45 @@
         "https://imagescf.dealercenter.net/640/480/202611-eb1f8faffd3c485cb897698ea97aacf8.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-ca2d6adc199f47f6b67edad9b2a6b5f5.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-b49d949cae4c411a9101fe6363451324.jpg"
+      ],
+      "loja": "summit"
+    },
+    {
+      "vin": "1GTUUGE8XRZ111984",
+      "stock": "111984",
+      "url": "https://www.thesummitmotorsports.com/inventory/gmc/sierra-1500-crew-cab/111984/",
+      "imageCount": 10,
+      "name": "2024 GMC SIERRA 1500 CREW CAB",
+      "price": null,
+      "totalPrice": null,
+      "priceText": "$49,999",
+      "wasPrice": null,
+      "dealerFee": null,
+      "mileage": 61709,
+      "transmission": "AUTOMATIC",
+      "drivetrain": "4WD",
+      "year": 2024,
+      "make": "GMC",
+      "model": "Sierra 1500 Crew Cab",
+      "title": "2024 GMC Sierra 1500 Crew Cab Denali Pickup 4D 6 1/2 ft",
+      "body": "PICKUP",
+      "fuel": "Diesel",
+      "engine": "6-CYL, TURBO DIESEL, 3.0 LITER",
+      "color": "Black",
+      "interior": "Black",
+      "mpg": "23/27",
+      "priceValue": 49999,
+      "photos": [
+        "https://imagescf.dealercenter.net/640/480/202612-7551fd5adbb145beb8da860de7e4a65d.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-7d52d00b2dad43039a40f9285de837c8.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-f46b40d480a44824a9ee82a857aea463.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-cefcd6aa8feb44928c4920bf70d5afa8.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-2388a2aa054a4c54823e5368bec31db6.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-f6a3af38d3f84d85be51327981a59cbb.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-6e317f1ce5154fa99f7026c0bc015424.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-523b81d6d3c74ac69db19dc19e6f5f17.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-1366b9812f9b4271b15518421978b079.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-eb00ca296e544e0e900bbccb89898ab4.jpg"
       ],
       "loja": "summit"
     },
@@ -1416,13 +1455,13 @@
       "priceValue": 27500,
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-3d60b1a11dc54ca785d05ebbcc976d90.jpg",
         "https://imagescf.dealercenter.net/640/480/202607-936655768d504400bbeca94a1eccc712.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-3d60b1a11dc54ca785d05ebbcc976d90.jpg",
         "https://imagescf.dealercenter.net/640/480/202612-d2b94a2c72ed47c0b43ee5e3adf90b9f.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-9c3947c0e10d40f98a42cc30496ec281.jpg",
         "https://imagescf.dealercenter.net/640/480/202612-67573edd52ed4c09897de847ac5cfc3d.jpg",
-        "https://imagescf.dealercenter.net/640/480/202612-0e5fcaa424eb43ecaf6d409bb8a64d5f.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-0e5fcaa424eb43ecaf6d409bb8a64d5f.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-d17986574fc14006b2011bbfee6e1606.jpg"
       ],
       "loja": "summit"
@@ -1496,16 +1535,16 @@
       "priceValue": 26999,
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-5dce8c50f615418eb5700db1d638d542.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-3f8a57a63a6a4be3894073bf2c2ff106.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-3edb0dfada514ec2a51f2dd744f0d737.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-cf14a3c17e654d528ba6d99ab78d6ee8.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-a7e08d0e3133482dab2eac457818ea64.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-9a37e30f6a86403cb0f93b1ab2c76d87.jpg",
-        "https://imagescf.dealercenter.net/640/480/202612-37e5376d57a84bb1aee078edee0cdd4b.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-b02fff6a62534e21a1543b006c71bfea.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-d17986574fc14006b2011bbfee6e1606.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-e507e72b424d4a90ab8d401f7db1631b.jpg"
+        "https://imagescf.dealercenter.net/640/480/202611-5dce8c50f615418eb5700db1d638d542.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-1032a3309b7148318cd156b397a1bc84.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-e507e72b424d4a90ab8d401f7db1631b.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-9a37e30f6a86403cb0f93b1ab2c76d87.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-37e5376d57a84bb1aee078edee0cdd4b.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-3edb0dfada514ec2a51f2dd744f0d737.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-4b0ae599430f480391664078f01a81c8.jpg"
       ],
       "loja": "summit"
     },
@@ -2984,8 +3023,8 @@
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
         "https://imagescf.dealercenter.net/640/480/202608-fb3643abc8c04ce388c4e43bcfa7cea9.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-b215e993200d4972bb8d119b4eb3b227.jpg",
-        "https://imagescf.dealercenter.net/640/480/202603-0d57422c3f5449b9b1496b5f16b210e1.jpg",
-        "https://imagescf.dealercenter.net/640/480/202604-482185a7efa94132b0f46e64d8c7acec.jpg"
+        "https://imagescf.dealercenter.net/640/480/202604-482185a7efa94132b0f46e64d8c7acec.jpg",
+        "https://imagescf.dealercenter.net/640/480/202603-0d57422c3f5449b9b1496b5f16b210e1.jpg"
       ],
       "loja": "summit"
     },
