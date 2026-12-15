@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T20:05:32.796Z",
+  "updatedAt": "2026-12-15T21:31:34.055Z",
   "source": "https://www.thesummitmotorsports.com/inventory/",
-  "count": 75,
+  "count": 74,
   "vehicles": [
     {
       "vin": "5UX23EM00S9W39693",
@@ -1150,46 +1150,6 @@
         "https://imagescf.dealercenter.net/640/480/202611-2362c0c24f0040ccb2b698bf3f02e634.jpg"
       ],
       "loja": "velocce"
-    },
-    {
-      "vin": "3C6UR5JJ5JG180320",
-      "stock": "",
-      "url": "https://www.thesummitmotorsports.com/inventory/ram/2500-crew-cab/180320/",
-      "imageCount": 0,
-      "name": "2018 RAM 2500 CREW CAB",
-      "price": 27999,
-      "totalPrice": 28898,
-      "priceText": "$28,898",
-      "wasPrice": null,
-      "dealerFee": 899,
-      "mileage": 116950,
-      "transmission": "AUTOMATIC",
-      "drivetrain": "4WD",
-      "year": 2018,
-      "make": "RAM",
-      "model": "2500 Crew Cab",
-      "title": "2018 RAM 2500 Crew Cab Big Horn Pickup 4D 8 ft",
-      "body": "PICKUP",
-      "fuel": "Gasoline",
-      "engine": "V8, HEMI, 6.4 LITER",
-      "color": "-",
-      "interior": "",
-      "mpg": "-/-",
-      "priceValue": 28898,
-      "photos": [
-        "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-4b0ae599430f480391664078f01a81c8.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-a7e08d0e3133482dab2eac457818ea64.jpg",
-        "https://imagescf.dealercenter.net/640/480/202612-37e5376d57a84bb1aee078edee0cdd4b.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-3edb0dfada514ec2a51f2dd744f0d737.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-f7f999806e7a41848183fdfdd1272321.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-3d60b1a11dc54ca785d05ebbcc976d90.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-1032a3309b7148318cd156b397a1bc84.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-b02fff6a62534e21a1543b006c71bfea.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-9a37e30f6a86403cb0f93b1ab2c76d87.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-cf14a3c17e654d528ba6d99ab78d6ee8.jpg"
-      ],
-      "loja": "summit"
     },
     {
       "vin": "1C6SRFPT7KN518864",
