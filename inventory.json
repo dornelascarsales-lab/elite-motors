@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T20:04:56.060Z",
+  "updatedAt": "2026-12-17T14:05:20.330Z",
   "source": "https://www.thesummitmotorsports.com/inventory/",
-  "count": 75,
+  "count": 76,
   "vehicles": [
     {
       "vin": "5UX23EM00S9W39693",
@@ -154,6 +154,45 @@
         "https://imagescf.dealercenter.net/640/480/202611-9e1d32fa38704cc28c5fc29c9b486319.jpg"
       ],
       "loja": "velocce"
+    },
+    {
+      "vin": "1C4SJSGP3RS186400",
+      "stock": "186400",
+      "url": "https://www.thesummitmotorsports.com/inventory/jeep/grand-wagoneer-l/186400/",
+      "imageCount": 10,
+      "name": "2024 JEEP GRAND WAGONEER L",
+      "price": null,
+      "totalPrice": null,
+      "priceText": "$46,999",
+      "wasPrice": null,
+      "dealerFee": null,
+      "mileage": 66389,
+      "transmission": "AUTOMATIC",
+      "drivetrain": "4WD",
+      "year": 2024,
+      "make": "Jeep",
+      "model": "Grand Wagoneer L",
+      "title": "2024 Jeep Grand Wagoneer L Series Iii Sport Utility 4D",
+      "body": "SUV",
+      "fuel": "Gasoline",
+      "engine": "6-CYL, HO, TWIN TURBO, 3.0 LITER",
+      "color": "White",
+      "interior": "Black",
+      "mpg": "14/20",
+      "priceValue": 46999,
+      "photos": [
+        "https://imagescf.dealercenter.net/640/480/202612-0717c0fee2c345518f9d148a4ae6628d.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-bd961f685ee44727908561ab4588c909.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-5c6ff225c1c94598b9c9e19b7837c8cd.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-3d7e89db624b47e38d11ea46c1ee69ea.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-1fd51a2408934b828a721200e287cd2d.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-cfbc576824db4184870b9c091bef29ee.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-27db1f82525f4b2385eeaed6cfd3e240.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-79cc11dc50084d8db80ee1b625484d76.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-28b884928bc441399733de3b5bdf2888.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-11ca1d3b622f40ecb0adc2e610970a57.jpg"
+      ],
+      "loja": "summit"
     },
     {
       "vin": "3GTUUGEL6NG528422",
@@ -820,6 +859,49 @@
       "loja": "summit"
     },
     {
+      "vin": "1C4SJVAT5NS206857",
+      "stock": "206857",
+      "url": "https://www.velocceauto.com/inventory/jeep/wagoneer/206857/",
+      "imageCount": 14,
+      "name": "2022 JEEP WAGONEER",
+      "price": null,
+      "totalPrice": null,
+      "priceText": "$29,999",
+      "wasPrice": null,
+      "dealerFee": null,
+      "mileage": 94827,
+      "transmission": "AUTOMATIC",
+      "drivetrain": "4WD",
+      "year": 2022,
+      "make": "Jeep",
+      "model": "Wagoneer",
+      "title": "2022 Jeep Wagoneer Series I Sport Utility 4D",
+      "body": "SUV",
+      "fuel": "Gasoline",
+      "engine": "V8, HEMI, ETORQUE, 5.7 LITER",
+      "color": "Gray",
+      "interior": "Black",
+      "mpg": "",
+      "priceValue": 29999,
+      "photos": [
+        "https://imagescf.dealercenter.net/640/480/202612-aa58e902837b4c309d064b1f9e3d866e.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-47a2be0f98774996a7801249459631d8.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-cfe44819186d4d19b8470e0ce7b36650.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-02801efba7b7423b9016a8a6244f8546.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-3ffae1d874a145398461212d1fd11004.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-1a0746d3cd644547a38e7d5cef8d9571.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-a75eb01cdaca422da21a157e659ef460.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-b82b66231b6546c28166cb396c624f6c.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-2673f1f206f4469d9859408466cd71d4.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-4b387390267d4d4ab89bc27f646f2e28.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-d45ed7c355254cfab6a3640b16d24607.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-653e3b0071254691891e85ef25777bf5.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-b56ea1cb8bb043d2bce65d742ebc2561.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-204c8b6ee56843a2a92dec39b50e11b5.jpg"
+      ],
+      "loja": "velocce"
+    },
+    {
       "vin": "1GCPYFED5MZ131870",
       "stock": "131870",
       "url": "https://www.velocceauto.com/inventory/chevrolet/silverado-1500-crew-cab/131870/",
@@ -1379,12 +1461,13 @@
       "priceValue": 27500,
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-3d60b1a11dc54ca785d05ebbcc976d90.jpg",
         "https://imagescf.dealercenter.net/640/480/202612-d2b94a2c72ed47c0b43ee5e3adf90b9f.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-0717c0fee2c345518f9d148a4ae6628d.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-9c3947c0e10d40f98a42cc30496ec281.jpg",
-        "https://imagescf.dealercenter.net/640/480/202612-0e5fcaa424eb43ecaf6d409bb8a64d5f.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-d17986574fc14006b2011bbfee6e1606.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-3d60b1a11dc54ca785d05ebbcc976d90.jpg"
+        "https://imagescf.dealercenter.net/640/480/202612-0e5fcaa424eb43ecaf6d409bb8a64d5f.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-d17986574fc14006b2011bbfee6e1606.jpg"
       ],
       "loja": "summit"
     },
@@ -1415,16 +1498,16 @@
       "priceValue": 26999,
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-b02fff6a62534e21a1543b006c71bfea.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-d17986574fc14006b2011bbfee6e1606.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-4b0ae599430f480391664078f01a81c8.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-9a37e30f6a86403cb0f93b1ab2c76d87.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-a7e08d0e3133482dab2eac457818ea64.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-f04840d6c18948e2b1b17a86cd31c549.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-cf14a3c17e654d528ba6d99ab78d6ee8.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-3f8a57a63a6a4be3894073bf2c2ff106.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-1032a3309b7148318cd156b397a1bc84.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-cf14a3c17e654d528ba6d99ab78d6ee8.jpg",
         "https://imagescf.dealercenter.net/640/480/202612-37e5376d57a84bb1aee078edee0cdd4b.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-3edb0dfada514ec2a51f2dd744f0d737.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-b02fff6a62534e21a1543b006c71bfea.jpg"
+        "https://imagescf.dealercenter.net/640/480/202611-3edb0dfada514ec2a51f2dd744f0d737.jpg"
       ],
       "loja": "summit"
     },
@@ -1825,16 +1908,16 @@
       "priceValue": 21999,
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202612-0ac205fa03584be5969e68e60d3c65f2.jpg",
-        "https://imagescf.dealercenter.net/640/480/202612-4d259fcc5f254ff4b829d1f2789241ae.jpg",
-        "https://imagescf.dealercenter.net/640/480/202612-37e5376d57a84bb1aee078edee0cdd4b.jpg",
-        "https://imagescf.dealercenter.net/640/480/202612-ed62abc9e9884f3bacd2ee1696097684.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-3edb0dfada514ec2a51f2dd744f0d737.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-3f8a57a63a6a4be3894073bf2c2ff106.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-1032a3309b7148318cd156b397a1bc84.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-cf14a3c17e654d528ba6d99ab78d6ee8.jpg",
-        "https://imagescf.dealercenter.net/640/480/202612-563a6aad68eb4fcc839aaf692a338fb5.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-e507e72b424d4a90ab8d401f7db1631b.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-2c11b959bac4459284da0116679006bb.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-4b0ae599430f480391664078f01a81c8.jpg",
+        "https://imagescf.dealercenter.net/640/480/202610-3d60b1a11dc54ca785d05ebbcc976d90.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-f7f999806e7a41848183fdfdd1272321.jpg",
-        "https://imagescf.dealercenter.net/640/480/202612-7551fd5adbb145beb8da860de7e4a65d.jpg"
+        "https://imagescf.dealercenter.net/640/480/202611-32c4bc3707794f038215aeb49c9b5546.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-7551fd5adbb145beb8da860de7e4a65d.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-ed62abc9e9884f3bacd2ee1696097684.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-48db05c73a314e7c897f786922fd0b99.jpg",
+        "https://imagescf.dealercenter.net/640/480/202611-d17986574fc14006b2011bbfee6e1606.jpg"
       ],
       "loja": "summit"
     },
@@ -1929,6 +2012,45 @@
       "loja": "summit"
     },
     {
+      "vin": "1C6SRFHT3KN692087",
+      "stock": "692087",
+      "url": "https://www.thesummitmotorsports.com/inventory/ram/1500-crew-cab/692087/",
+      "imageCount": 10,
+      "name": "2019 RAM 1500 CREW CAB",
+      "price": null,
+      "totalPrice": null,
+      "priceText": "$21,999",
+      "wasPrice": null,
+      "dealerFee": null,
+      "mileage": 149901,
+      "transmission": "AUTOMATIC",
+      "drivetrain": "4WD",
+      "year": 2019,
+      "make": "RAM",
+      "model": "1500 Crew Cab",
+      "title": "2019 RAM 1500 Crew Cab Limited Pickup 4D 5 1/2 ft",
+      "body": "PICKUP",
+      "fuel": "Gasoline",
+      "engine": "V8, HEMI, 5.7 LITER",
+      "color": "-",
+      "interior": "",
+      "mpg": "15/21",
+      "priceValue": 21999,
+      "photos": [
+        "https://imagescf.dealercenter.net/640/480/202612-f04840d6c18948e2b1b17a86cd31c549.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-d775dab46c5f4515a2b4d7ee31189c69.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-46f49ae1c07a46268e604b5f3ac04c3a.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-58cb56250fe34883a61c6a0b773d70db.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-79328cb7a63b47fcb80f0f2af773e39b.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-1ca8cc930dfa4a0bbe380901205fa087.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-e91444c0cc8c4ae7800ad46785feb3a2.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-73694e79d6ea4fd7a925b694ed21d58c.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-6d8b1ac2665942b999de8583e9fe5bbb.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-9685987bc30948379199ce438e2d36e2.jpg"
+      ],
+      "loja": "summit"
+    },
+    {
       "vin": "1FMJU1KT0KEA20319",
       "stock": "A20319",
       "url": "https://www.velocceauto.com/inventory/ford/expedition/a20319/",
@@ -1969,46 +2091,6 @@
         "https://imagescf.dealercenter.net/640/480/202611-6171ab6c02d04966b986a2939cddbe62.jpg"
       ],
       "loja": "velocce"
-    },
-    {
-      "vin": "1C6SRFHT3KN692087",
-      "stock": "",
-      "url": "https://www.thesummitmotorsports.com/inventory/ram/1500-crew-cab/692087/",
-      "imageCount": 0,
-      "name": "2019 RAM 1500 CREW CAB",
-      "price": null,
-      "totalPrice": null,
-      "priceText": "$21,990",
-      "wasPrice": null,
-      "dealerFee": null,
-      "mileage": 149901,
-      "transmission": "AUTOMATIC",
-      "drivetrain": "4WD",
-      "year": 2019,
-      "make": "RAM",
-      "model": "1500 Crew Cab",
-      "title": "2019 RAM 1500 Crew Cab Limited Pickup 4D 5 1/2 ft",
-      "body": "PICKUP",
-      "fuel": "Gasoline",
-      "engine": "V8, HEMI, 5.7 LITER",
-      "color": "-",
-      "interior": "",
-      "mpg": "15/21",
-      "priceValue": 21990,
-      "photos": [
-        "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-d17986574fc14006b2011bbfee6e1606.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-4b0ae599430f480391664078f01a81c8.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-9a37e30f6a86403cb0f93b1ab2c76d87.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-a7e08d0e3133482dab2eac457818ea64.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-3f8a57a63a6a4be3894073bf2c2ff106.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-1032a3309b7148318cd156b397a1bc84.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-cf14a3c17e654d528ba6d99ab78d6ee8.jpg",
-        "https://imagescf.dealercenter.net/640/480/202612-37e5376d57a84bb1aee078edee0cdd4b.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-3edb0dfada514ec2a51f2dd744f0d737.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-b02fff6a62534e21a1543b006c71bfea.jpg"
-      ],
-      "loja": "summit"
     },
     {
       "vin": "3C6UR4CL7GG386966",
@@ -2591,39 +2673,6 @@
       "loja": "velocce"
     },
     {
-      "vin": "1C6RR7VM3FS617298",
-      "stock": "TR617298",
-      "url": "https://www.thesummitmotorsports.com/inventory/ram/1500-crew-cab/tr617298/",
-      "imageCount": 4,
-      "name": "2015 RAM 1500 CREW CAB",
-      "price": null,
-      "totalPrice": null,
-      "priceText": "$10,999",
-      "wasPrice": null,
-      "dealerFee": null,
-      "mileage": 215508,
-      "transmission": "AUTOMATIC",
-      "drivetrain": "4WD",
-      "year": 2015,
-      "make": "RAM",
-      "model": "1500 Crew Cab",
-      "title": "2015 RAM 1500 Crew Cab Laramie Pickup 4D 6 1/3 ft",
-      "body": "PICKUP",
-      "fuel": "Diesel",
-      "engine": "V6, TURBO ECODIESEL, 3.0L",
-      "color": "Black",
-      "interior": "Black",
-      "mpg": "19/27",
-      "priceValue": 10999,
-      "photos": [
-        "https://imagescf.dealercenter.net/640/480/202610-a7e08d0e3133482dab2eac457818ea64.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-cc86ea59a6274072a97564177dd95c09.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-f11e548daac6452daa19898bf3882f7c.jpg",
-        "https://imagescf.dealercenter.net/640/480/202610-61789d82a5954d628c62bcbdeeb01495.jpg"
-      ],
-      "loja": "summit"
-    },
-    {
       "vin": "KM8J23A40HU530714",
       "stock": "530714",
       "url": "https://www.velocceauto.com/inventory/hyundai/tucson/530714/",
@@ -3129,9 +3178,10 @@
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
         "https://imagescf.dealercenter.net/640/480/202612-0e5fcaa424eb43ecaf6d409bb8a64d5f.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-0717c0fee2c345518f9d148a4ae6628d.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-9c3947c0e10d40f98a42cc30496ec281.jpg",
-        "https://imagescf.dealercenter.net/640/480/202612-d2b94a2c72ed47c0b43ee5e3adf90b9f.jpg",
         "https://imagescf.dealercenter.net/640/480/202611-b6771b79d2f141e09f01d1c8981ec397.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-d2b94a2c72ed47c0b43ee5e3adf90b9f.jpg",
         "https://imagescf.dealercenter.net/640/480/202612-4d259fcc5f254ff4b829d1f2789241ae.jpg"
       ],
       "loja": "summit"
@@ -3164,9 +3214,9 @@
       "photos": [
         "https://imagescf.dealercenter.net/640/480/202512-a7d66eb3e9004306b6c2f7c89533ae13.jpg",
         "https://imagescf.dealercenter.net/640/480/202608-fb3643abc8c04ce388c4e43bcfa7cea9.jpg",
-        "https://imagescf.dealercenter.net/640/480/202604-482185a7efa94132b0f46e64d8c7acec.jpg",
         "https://imagescf.dealercenter.net/640/480/202610-b215e993200d4972bb8d119b4eb3b227.jpg",
-        "https://imagescf.dealercenter.net/640/480/202603-0d57422c3f5449b9b1496b5f16b210e1.jpg"
+        "https://imagescf.dealercenter.net/640/480/202603-0d57422c3f5449b9b1496b5f16b210e1.jpg",
+        "https://imagescf.dealercenter.net/640/480/202604-482185a7efa94132b0f46e64d8c7acec.jpg"
       ],
       "loja": "summit"
     },
