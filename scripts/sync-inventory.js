@@ -80,7 +80,8 @@ async function scrapeDetail(page, v) {
   for (const m of html.matchAll(/imagescf\.dealercenter\.net\/\d+\/\d+\/([0-9a-f]{6}-[0-9a-f]{32}\.jpg)/g)) {
     if (!ids.includes(m[1])) ids.push(m[1]);
   }
-  const count = v.imageCount || ids.length;
+  // 28/12: sem imageCount = carro ainda sem foto; antes pegava as fotos dos carros parecidos da página
+  const count = v.imageCount;
   const photos = ids.slice(0, count).map(id => `https://imagescf.dealercenter.net/640/480/${id}`);
 
   const spec = label => {

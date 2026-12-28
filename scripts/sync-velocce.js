@@ -136,7 +136,14 @@ async function main() {
   const todos = [...summit, ...velocce];
   const vendidos = todos.filter(v => !(v.priceValue > 0));
   if (vendidos.length) console.log(`  fora do site (sem preço = vendido): ${vendidos.map(v => `${v.name} (${v.loja} ${v.stock})`).join(', ')}`);
-  const vehicles = todos.filter(v => v.priceValue > 0).sort((a, b) => (b.priceValue || 0) - (a.priceValue || 0));
+  // 28/12: carro sem foto própria fica fora, e o mesmo VIN nas duas lojas entra uma vez só (fica o de menor preço)
+  const semFoto = todos.filter(v => v.priceValue > 0 && !(v.photos || []).length);
+  if (semFoto.length) console.log(`  fora do site (sem foto): ${semFoto.map(v => `${v.name} (${v.loja} ${v.stock})`).join(', ')}`);
+  const vistos = new Set();
+  const vehicles = todos.filter(v => v.priceValue > 0 && (v.photos || []).length)
+    .sort((a, b) => a.priceValue - b.priceValue)
+    .filter(v => !v.vin || (!vistos.has(v.vin) && vistos.add(v.vin)))
+    .sort((a, b) => (b.priceValue || 0) - (a.priceValue || 0));
   fs.writeFileSync(OUT_PATH, JSON.stringify({ ...inv, updatedAt: new Date().toISOString(), count: vehicles.length, vehicles }, null, 2));
   console.log(`inventory.json: ${summit.length} da Summit + ${velocce.length} da Velocce = ${vehicles.length} carros`);
 }
