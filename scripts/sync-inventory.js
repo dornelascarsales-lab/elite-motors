@@ -21,19 +21,32 @@ const titleCase = s => (s || '').toLowerCase().split(/(\s+)/)
 // 23/10/2026: a Summit trocou a paginação (?page_no=N) por rolagem infinita de 9 em 9 carros.
 // Agora abre /inventory/ uma vez e rola até parar de chegar carro novo.
 async function loadAllByScroll(page) {
-  await page.goto(`${BASE}/inventory/`, { waitUntil: 'domcontentloaded', timeout: 90000 });
-  await page.waitForSelector('.vehicle-container', { timeout: 30000 }).catch(() => {});
-  await page.waitForTimeout(4000);
-  await page.mouse.move(700, 500).catch(() => {});
-  let last = 0, stable = 0;
-  for (let i = 0; i < 40 && stable < 3; i++) {
-    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
-    await page.mouse.wheel(0, 3000).catch(() => {});
-    await page.waitForTimeout(3500);
-    const n = await page.$$eval('.vehicle-container', e => e.length);
-    console.log(`  rolagem ${i + 1}: ${n} carros`);
-    if (n === last) stable++; else { stable = 0; last = n; }
+  // 28/12: às vezes a rolagem não "acorda" e a lista trava nos 9 primeiros. Agora sobe e desce a cada volta
+  // e, se vier menos blocos do que a Summit declara, recarrega a página (até 4 tentativas).
+  for (let tentativa = 1; tentativa <= 4; tentativa++) {
+    await page.goto(`${BASE}/inventory/`, { waitUntil: 'domcontentloaded', timeout: 90000 });
+    await page.waitForSelector('.vehicle-container', { timeout: 30000 }).catch(() => {});
+    await page.waitForLoadState('load', { timeout: 30000 }).catch(() => {});
+    await page.waitForTimeout(4000);
+    await page.mouse.move(700, 500).catch(() => {});
+    const blocos = parseInt(await page.$eval('[data-total-pages]', el => el.dataset.totalPages).catch(() => '0'), 10);
+    let last = 0, stable = 0;
+    for (let i = 0; i < 40 && stable < 4; i++) {
+      await page.evaluate(() => window.scrollTo(0, Math.max(0, document.body.scrollHeight - 3500)));
+      await page.waitForTimeout(500);
+      await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+      await page.mouse.wheel(0, 3000).catch(() => {});
+      await page.waitForTimeout(3500);
+      const n = await page.$$eval('.vehicle-container', e => e.length);
+      console.log(`  rolagem ${i + 1}: ${n} carros`);
+      if (n === last) stable++; else { stable = 0; last = n; }
+    }
+    if (last > 0 && last > (blocos - 1) * 9) return;
+    console.log(`  tentativa ${tentativa}: só ${last} carros para ${blocos || '?'} blocos de 9${tentativa < 4 ? ', recarregando' : ''}`);
+    if (tentativa < 4) await page.waitForTimeout(10000 * tentativa);
   }
+  // sem a lista completa, não publica (senão carro à venda sumiria do site)
+  throw new Error('A lista da Summit não carregou inteira em 4 tentativas. Não atualizei.');
 }
 
 async function scrapeListingPage(page) {
