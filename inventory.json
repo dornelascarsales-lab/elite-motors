@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T20:05:10.251Z",
+  "updatedAt": "2026-12-29T14:05:07.684Z",
   "source": "https://www.thesummitmotorsports.com/inventory/",
-  "count": 63,
+  "count": 62,
   "vehicles": [
     {
       "vin": "1GYS4GKL5PR334330",
@@ -237,46 +237,6 @@
         "https://imagescf.dealercenter.net/640/480/202612-79cc11dc50084d8db80ee1b625484d76.jpg",
         "https://imagescf.dealercenter.net/640/480/202612-28b884928bc441399733de3b5bdf2888.jpg",
         "https://imagescf.dealercenter.net/640/480/202612-11ca1d3b622f40ecb0adc2e610970a57.jpg"
-      ],
-      "loja": "summit"
-    },
-    {
-      "vin": "3GTUUGEL6NG528422",
-      "stock": "528422",
-      "url": "https://www.thesummitmotorsports.com/inventory/gmc/sierra-1500-crew-cab/528422/",
-      "imageCount": 11,
-      "name": "2022 GMC SIERRA 1500 CREW CAB",
-      "price": null,
-      "totalPrice": null,
-      "priceText": "$44,999",
-      "wasPrice": null,
-      "dealerFee": null,
-      "mileage": 81935,
-      "transmission": "AUTOMATIC",
-      "drivetrain": "4WD",
-      "year": 2022,
-      "make": "GMC",
-      "model": "Sierra 1500 Crew Cab",
-      "title": "2022 GMC Sierra 1500 Crew Cab Denali Pickup 4D 5 3/4 ft",
-      "body": "PICKUP",
-      "fuel": "Gasoline",
-      "engine": "V8, ECOTEC3, DFM, 6.2 LITER",
-      "color": "Black",
-      "interior": "Black",
-      "mpg": "14/19",
-      "priceValue": 44999,
-      "photos": [
-        "https://imagescf.dealercenter.net/640/480/202611-2c11b959bac4459284da0116679006bb.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-00519d694cd1497aad573bb19662fbc7.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-54db4ec18aae4c50b2ddca0984749f5b.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-2a3d0b3366e84ae282cefbf9d45c1ecf.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-98f0b93851cd45fc95ba9850a02dab13.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-1f18197995da4319a119634cf1ae28f5.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-58b8bd51757e410ab5c115a6231ac630.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-eb8c3d10434b46b4abb0926844ff0329.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-c0a7b43a35834717b98cbcfc4a3a86ba.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-95d470cf4bec4efdb387542d642a85b1.jpg",
-        "https://imagescf.dealercenter.net/640/480/202611-d0154cd66ba94543875bd7303d4bdf7e.jpg"
       ],
       "loja": "summit"
     },
