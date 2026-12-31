@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T14:04:54.932Z",
+  "updatedAt": "2026-12-31T20:05:13.350Z",
   "source": "https://www.thesummitmotorsports.com/inventory/",
-  "count": 61,
+  "count": 62,
   "vehicles": [
     {
       "vin": "5UX23EM00S9W39693",
@@ -722,6 +722,48 @@
         "https://imagescf.dealercenter.net/640/480/202611-ebe0f7c1c139429aa7c7ace166c6a426.jpg"
       ],
       "loja": "velocce"
+    },
+    {
+      "vin": "5TFHY5F14JX684133",
+      "stock": "TR684133",
+      "url": "https://www.thesummitmotorsports.com/inventory/toyota/tundra-crewmax/tr684133/",
+      "imageCount": 13,
+      "name": "2018 TOYOTA TUNDRA CREWMAX",
+      "price": null,
+      "totalPrice": null,
+      "priceText": "$32,999",
+      "wasPrice": null,
+      "dealerFee": null,
+      "mileage": 81100,
+      "transmission": "AUTOMATIC",
+      "drivetrain": "4WD",
+      "year": 2018,
+      "make": "Toyota",
+      "model": "Tundra Crewmax",
+      "title": "2018 Toyota Tundra Crewmax Limited Pickup 4D 5 1/2 ft",
+      "body": "PICKUP",
+      "fuel": "Gasoline",
+      "engine": "V8, 5.7 LITER",
+      "color": "-",
+      "interior": "",
+      "mpg": "13/17",
+      "priceValue": 32999,
+      "photos": [
+        "https://imagescf.dealercenter.net/640/480/202612-a8048923b64d4c81b93ed6a5d5666b0e.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-c98566ac02f54171b9a7a8bb57053227.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-b240b03f468b440eb5224c670f73d5ea.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-3f828c1f41814591a1af37690196b7d7.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-c4633e65a84e4bc6ad40b4f39f1ed7b7.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-079cde86386c425fbd97422595676484.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-d295b66d2b3448719d920824474f0226.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-fb49e1746d114e4d8691bf215a63934e.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-12b8a730d1424aeca9aae1ea622e7d98.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-a22b6ca05c4a499c91b8aa53de957399.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-a26e9a14924b4b009ddbdd4bce7672b4.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-d0b6bad9c9734178a2442d6edbc8dafc.jpg",
+        "https://imagescf.dealercenter.net/640/480/202612-f47c0db06d9e491f9d529f97c4a1749d.jpg"
+      ],
+      "loja": "summit"
     },
     {
       "vin": "1GTU9FEL4NZ182494",
